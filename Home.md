@@ -18,5 +18,5 @@
 
 4. Email Address to which the alerts will have to reach (the nearest network administrator) is also added at Runtime.
 
-# To initiate the Working of the System:
+# Usage:
 Run: `$python run.py`
